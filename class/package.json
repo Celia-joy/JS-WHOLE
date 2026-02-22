@@ -1,0 +1,18 @@
+{
+  "name": "class",
+  "version": "1.0.0",
+  "description": "Learning to export modules",
+  "main": "Monday.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon Calculator_server.js"  
+  },
+  "keywords": [],
+  "author": "Celia",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
